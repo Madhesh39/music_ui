@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #111, #333);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.player {
+    width: 300px;
+    padding: 25px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 18px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+}
+
+.album img {
+    width: 180px;
+    height: 180px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+h2 {
+    margin-top: 15px;
+}
+
+p {
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.toggle-btn {
+    width: 120px;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #1db954;
+    color: #000;
+    transition: 0.3s;
+}
+
+.toggle-btn.pause {
+    background: #ff5252;
+    color: #fff;
+}
+
+.toggle-btn:hover {
+    transform: scale(1.1);
+}
+ 
